@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@pageObjects/*": ["./tests/page-objects/*"],
+      "@fixtures/*": ["./tests/fixtures/*"]
+    },
+    "target": "ESNext",
+    "module": "CommonJS",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules"]
+}
